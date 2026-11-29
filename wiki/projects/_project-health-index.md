@@ -1,24 +1,24 @@
 # Project Health Index
 
 > Category: projects
-> Updated: 2026-11-28T16:04:34Z
+> Updated: 2026-11-29T04:04:39Z
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-11-28 16:04 UTC (git)
-> Version: r471 / 2dce17da
+> Last edited: 2026-11-29 04:03 UTC (git)
+> Version: r472 / 360ad7a7
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
 
 ## Summary
 
-- NUC1 repos tracked: 22
+- NUC1 repos tracked: 29
 - With project page: 7
-- Without project page: 15
+- Without project page: 22
 - Dirty (uncommitted): 4
 - Diverged (ahead + behind): 2
-- Clean: 16
+- Clean: 23
 
 ## Pages Updated This Run
 
@@ -41,8 +41,15 @@ KB METADATA -->
 - **Slimefun4** — DIVERGED
 - **actual-budget** — clean
 - **black-fish-farms-morning-brief** — DIRTY
+- **c2-baseline-reconciliation** — clean
 - **c2-development** — clean
 - **c2-integrated** — clean
+- **c2-owner-launcher** — clean
+- **c2-tmpfs-compat** — clean
+- **c3-executor-completion** — clean
+- **c3-path-repair** — clean
+- **c3-preapproval-reconciliation** — clean
+- **c3-production-preparation** — clean
 - **memories** — clean
 - **plugins** — clean
 - **plugins-clone-EZQNz8** — clean
@@ -61,8 +68,15 @@ KB METADATA -->
 | Slimefun4 | — | ⚠️ DIVERGED |
 | actual-budget | — | — |
 | black-fish-farms-morning-brief | ⚠️ DIRTY | — |
+| c2-baseline-reconciliation | — | — |
 | c2-development | — | — |
 | c2-integrated | — | — |
+| c2-owner-launcher | — | — |
+| c2-tmpfs-compat | — | — |
+| c3-executor-completion | — | — |
+| c3-path-repair | — | — |
+| c3-preapproval-reconciliation | — | — |
+| c3-production-preparation | — | — |
 | kb | ⚠️ DIRTY | — |
 | mailbox_outbox | — | — |
 | memories | — | — |

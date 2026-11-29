@@ -1,19 +1,19 @@
 # NUC2 Current State
 
 > Category: architecture
-> Updated: 2026-11-28T16:04:34Z
+> Updated: 2026-11-29T04:04:39Z
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-11-28 16:04 UTC (git)
-> Version: r476 / 2dce17da
+> Last edited: 2026-11-29 04:03 UTC (git)
+> Version: r477 / 360ad7a7
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
 
 ## Host
 - **Hostname:** slimy-nuc2
-- **Last updated:** 2026-11-28T16:04:34Z
+- **Last updated:** 2026-11-29T04:04:39Z
 
 ## Active Services
 - - pm2: not available

@@ -1,12 +1,12 @@
 # Repo Health Overview
 
 > Category: projects
-> Updated: 2026-11-28T16:04:34Z
+> Updated: 2026-11-29T04:04:39Z
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-11-28 16:04 UTC (git)
-> Version: r477 / 2dce17da
+> Last edited: 2026-11-29 04:03 UTC (git)
+> Version: r478 / 360ad7a7
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
@@ -26,16 +26,16 @@ KB METADATA -->
 | c2-integrated | — | — |
 | proc-diagnostic | — | — |
 | c2-development | — | — |
+| c3-production-preparation | — | — |
+| c2-tmpfs-compat | — | — |
+| c2-baseline-reconciliation | — | — |
+| c3-path-repair | — | — |
+| c3-executor-completion | — | — |
+| c3-preapproval-reconciliation | — | — |
+| c2-owner-launcher | — | — |
 | kb | ⚠️ YES | — |
 | ned-autonomous | — | — |
 | stoat-source | — | — |
-| mailbox_outbox | — | — |
-| slimy-chat | — | — |
-| receipt-vault | — | — |
-| black-fish-farms-morning-brief | ⚠️ YES | — |
-| actual-budget | — | — |
-| slimy-monorepo | — | ⚠️ YES |
-| plugins-clone-EZQNz8 | — | — |
 
 ### NUC2 Repos
 - _NUC2 repo state parsed from local git status_
