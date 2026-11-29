@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-11-29 04:03 UTC (git)
-> Version: r478 / 360ad7a7
+> Last edited: 2026-11-29 04:04 UTC (git)
+> Version: r479 / aa07c1bc
 KB METADATA -->
 
 The Slimy monorepo hosts web, bot, and supporting packages with shared CI and infrastructure documentation.
