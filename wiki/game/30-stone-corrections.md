@@ -10,8 +10,8 @@ tags: [apostle,organ,brain]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-11-29 04:04 UTC (git)
-> Version: r319 / aa07c1bc
+> Last edited: 2026-11-29 16:04 UTC (git)
+> Version: r320 / f015d42b
 KB METADATA -->
 
 # 30 Stone Corrections

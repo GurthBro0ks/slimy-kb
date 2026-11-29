@@ -10,8 +10,8 @@ tags: [relic]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-11-29 04:04 UTC (git)
-> Version: r297 / aa07c1bc
+> Last edited: 2026-11-29 16:04 UTC (git)
+> Version: r298 / f015d42b
 KB METADATA -->
 
 # Thread Ultimate Divine Dragon
