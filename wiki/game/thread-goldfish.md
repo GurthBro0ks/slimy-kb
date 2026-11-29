@@ -10,8 +10,8 @@ tags: [goldfish,minion,rush]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-11-28 16:03 UTC (git)
-> Version: r294 / 36073829
+> Last edited: 2026-11-28 16:04 UTC (git)
+> Version: r295 / 2dce17da
 KB METADATA -->
 
 # Thread Goldfish
