@@ -8,8 +8,8 @@
 > Status: reviewed
 
 <!-- KB METADATA
-> Last edited: 2026-11-30 16:05 UTC (git)
-> Version: r475 / 2863d13d
+> Last edited: 2026-12-01 04:04 UTC (git)
+> Version: r476 / c09f9d67
 KB METADATA -->
 
 Canonical server state snapshot for slimy-nuc2. See also [NUC Topology and Services](nuc-topology-and-services.md) for cross-NUC service placement.

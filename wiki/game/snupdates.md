@@ -10,8 +10,8 @@ tags: [compass]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-11-30 16:05 UTC (git)
-> Version: r303 / 2863d13d
+> Last edited: 2026-12-01 04:04 UTC (git)
+> Version: r304 / c09f9d67
 KB METADATA -->
 
 # Snupdates
