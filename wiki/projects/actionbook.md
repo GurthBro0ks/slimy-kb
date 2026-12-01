@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-11-30 16:04 UTC (git)
-> Version: r472 / bbe5a126
+> Last edited: 2026-11-30 16:05 UTC (git)
+> Version: r473 / 2863d13d
 KB METADATA -->
 
 Browser Action Engine for AI Agents — provides website action manuals and DOM selectors via MCP protocol so AI agents can operate websites precisely without parsing HTML each time.
