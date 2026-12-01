@@ -1,6 +1,6 @@
 # NUC2 State Digest
 
-**Timestamp:** 2026-12-01T04:04:34Z
+**Timestamp:** 2026-12-01T16:04:46Z
 **Host:** slimy-nuc2
 
 ## Systemd User Services
@@ -9,12 +9,12 @@
 
 ## Systemd User Timers
 
--                                  - Tue 2026-12-01 04:04:33 UTC    964ms ago kb-maintenance.timer           kb-maintenance.service
--                                  - Tue 2026-12-01 04:04:33 UTC    966ms ago wiki-manager-stage1.timer      wiki-manager-stage1.service
+-                                        - Tue 2026-12-01 16:04:45 UTC       1s ago kb-maintenance.timer           kb-maintenance.service
+-                                        - Tue 2026-12-01 16:04:45 UTC       1s ago wiki-manager-stage1.timer      wiki-manager-stage1.service
 
 ## KB Maintenance Timer
 
--                                  - Tue 2026-12-01 04:04:33 UTC       1s ago kb-maintenance.timer           kb-maintenance.service
+-                                        - Tue 2026-12-01 16:04:45 UTC       1s ago kb-maintenance.timer           kb-maintenance.service
 
 ## Active PM2 Processes
 
@@ -36,28 +36,4 @@ LISTEN 0      4096   [fd7a:115c:a1e0::5737:773e]%tailscale0:443           [::]:*
 
 ## Disk Usage (KB-relevant paths)
 
-41M	/home/slimy/kb
-79G	/home/slimy
-- /home/slimy: (unable to measure)
-
-## Uptime
-
- 04:05:36 up 19 days, 12:13, 10 users,  load average: 1.13, 1.28, 1.70
-
-## KB Git Status
-
- M raw/research/2026-12-01-slimy-nuc2-state.md
-- ahead: 0
-- behind: 0
-
-## KB Health Snapshot
-
-- orphans (total): 86
-- weak-links (total): 8
-
-## KB Raw Files (recent, 48h)
-
-- 16 raw/*.md files modified in last 48h
-
-## Vault Sync Status
-
+42M	/home/slimy/kb

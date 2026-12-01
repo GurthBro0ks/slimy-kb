@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-01 04:04 UTC (git)
-> Version: r474 / c09f9d67
+> Last edited: 2026-12-01 04:05 UTC (git)
+> Version: r475 / 9afa49d6
 KB METADATA -->
 
 The active auth model is email/password via `lib/slimy-auth` and MySQL-backed sessions.

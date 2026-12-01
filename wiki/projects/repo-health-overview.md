@@ -5,8 +5,8 @@
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-01 04:04 UTC (git)
-> Version: r486 / c09f9d67
+> Last edited: 2026-12-01 04:05 UTC (git)
+> Version: r487 / 9afa49d6
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
