@@ -10,8 +10,8 @@ tags: [relic,biozilla,mantis,rush,f2p,tech,crit]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-01 16:04 UTC (git)
-> Version: r306 / 2368cf1a
+> Last edited: 2026-12-01 16:05 UTC (git)
+> Version: r307 / 0f3d316c
 KB METADATA -->
 
 # Thread Edge Minions
