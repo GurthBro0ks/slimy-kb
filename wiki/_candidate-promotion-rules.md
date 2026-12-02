@@ -1,12 +1,12 @@
 # Harness Candidate Promotion Rules
 
 > Category: concepts
-> Updated: 2026-12-02T04:06:01Z
+> Updated: 2026-12-02T16:05:58Z
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-02 04:06 UTC (git)
-> Version: r489 / 39d9eeca
+> Last edited: 2026-12-02 16:05 UTC (git)
+> Version: r490 / 15006363
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->

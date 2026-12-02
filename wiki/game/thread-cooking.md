@@ -10,8 +10,8 @@ tags: [liver,rift,orange]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-02 04:06 UTC (git)
-> Version: r309 / 39d9eeca
+> Last edited: 2026-12-02 16:05 UTC (git)
+> Version: r310 / 15006363
 KB METADATA -->
 
 # Thread Cooking
