@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-02 04:05 UTC (git)
-> Version: r477 / 1cb89848
+> Last edited: 2026-12-02 04:06 UTC (git)
+> Version: r478 / 39d9eeca
 KB METADATA -->
 
 This matrix documents the known communication paths between NUC1 and NUC2, with ownership and failure signatures.
