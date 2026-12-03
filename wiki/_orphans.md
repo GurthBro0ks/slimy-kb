@@ -4,8 +4,8 @@
 > Generated: 2026-12-03T16:05:02Z by kb-lint.sh
 
 <!-- KB METADATA
-> Last edited: 2026-12-03 04:06 UTC (git)
-> Version: r496 / 93b91924
+> Last edited: 2026-12-03 16:05 UTC (git)
+> Version: r497 / 4d1e388e
 KB METADATA -->
 
 **Total orphans: 43**
