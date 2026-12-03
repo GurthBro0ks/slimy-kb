@@ -10,8 +10,8 @@ tags: [relic,biozilla,goldfish,clam,hamster,mantis,push,civ]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-02 16:05 UTC (git)
-> Version: r310 / 15006363
+> Last edited: 2026-12-02 16:06 UTC (git)
+> Version: r311 / b28c3bb5
 KB METADATA -->
 
 # Thread Biozilla Relics

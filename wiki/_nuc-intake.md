@@ -5,8 +5,8 @@
 > Updated: 2026-04-09
 
 <!-- KB METADATA
-> Last edited: 2026-12-02 16:05 UTC (git)
-> Version: r478 / 15006363
+> Last edited: 2026-12-02 16:06 UTC (git)
+> Version: r479 / b28c3bb5
 KB METADATA -->
 
 ## Purpose
