@@ -6,8 +6,8 @@
 > Status: reviewed
 
 <!-- KB METADATA
-> Last edited: 2026-12-02 16:06 UTC (git)
-> Version: r480 / b28c3bb5
+> Last edited: 2026-12-03 04:05 UTC (git)
+> Version: r481 / 1b848da6
 KB METADATA -->
 
 Normalized GitHub remotes to SSH on NUC1 to match the autofinish non-interactive policy already in place on NUC2. All GurthBro0ks-owned repos now use SSH; third-party and local-only repos are excluded with appropriate guards.
