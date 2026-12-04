@@ -1,12 +1,12 @@
 # Project Health Index
 
 > Category: projects
-> Updated: 2026-12-03T16:05:54Z
+> Updated: 2026-12-04T04:05:57Z
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-03 16:05 UTC (git)
-> Version: r491 / 4e425094
+> Last edited: 2026-12-04 04:05 UTC (git)
+> Version: r492 / 54732368
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
@@ -16,9 +16,9 @@ KB METADATA -->
 - NUC1 repos tracked: 29
 - With project page: 7
 - Without project page: 22
-- Dirty (uncommitted): 4
+- Dirty (uncommitted): 5
 - Diverged (ahead + behind): 2
-- Clean: 23
+- Clean: 22
 
 ## Pages Updated This Run
 
@@ -47,7 +47,7 @@ KB METADATA -->
 - **c2-owner-launcher** — clean
 - **c2-tmpfs-compat** — clean
 - **c3-executor-completion** — clean
-- **c3-path-repair** — clean
+- **c3-path-repair** — DIRTY
 - **c3-preapproval-reconciliation** — clean
 - **c3-production-preparation** — clean
 - **memories** — clean
@@ -74,7 +74,7 @@ KB METADATA -->
 | c2-owner-launcher | — | — |
 | c2-tmpfs-compat | — | — |
 | c3-executor-completion | — | — |
-| c3-path-repair | — | — |
+| c3-path-repair | ⚠️ DIRTY | — |
 | c3-preapproval-reconciliation | — | — |
 | c3-production-preparation | — | — |
 | kb | ⚠️ DIRTY | — |

@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-03 16:05 UTC (git)
-> Version: r484 / 4e425094
+> Last edited: 2026-12-04 04:05 UTC (git)
+> Version: r485 / 54732368
 KB METADATA -->
 
 This article captures recurring failures and proven fixes from recent execution history.

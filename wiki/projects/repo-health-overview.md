@@ -1,12 +1,12 @@
 # Repo Health Overview
 
 > Category: projects
-> Updated: 2026-12-03T16:05:54Z
+> Updated: 2026-12-04T04:05:57Z
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-03 16:05 UTC (git)
-> Version: r497 / 4e425094
+> Last edited: 2026-12-04 04:05 UTC (git)
+> Version: r498 / 54732368
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
@@ -29,7 +29,7 @@ KB METADATA -->
 | c3-production-preparation | — | — |
 | c2-tmpfs-compat | — | — |
 | c2-baseline-reconciliation | — | — |
-| c3-path-repair | — | — |
+| c3-path-repair | ⚠️ YES | — |
 | c3-executor-completion | — | — |
 | c3-preapproval-reconciliation | — | — |
 | c2-owner-launcher | — | — |
@@ -41,7 +41,7 @@ KB METADATA -->
 - _NUC2 repo state parsed from local git status_
 
 ## Action Required
-- **Dirty on NUC1:** source_review, slimy-harness, kb, black-fish-farms-morning-brief — commit or stash
+- **Dirty on NUC1:** source_review, slimy-harness, c3-path-repair, kb, black-fish-farms-morning-brief — commit or stash
 - **Diverged on NUC1:** Slimefun4, slimy-monorepo — merge or rebase
 
 <!-- END MACHINE MANAGED -->
