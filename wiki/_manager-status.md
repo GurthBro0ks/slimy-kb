@@ -1,14 +1,14 @@
 # Wiki Manager Status
 
 > Category: concepts
-> Updated: 2026-12-04T04:05:57Z
+> Updated: 2026-12-04T16:06:01Z
 
 <!-- KB METADATA
-> Last edited: 2026-12-04 04:06 UTC (git)
-> Version: r501 / 2fd5d1af
+> Last edited: 2026-12-04 16:05 UTC (git)
+> Version: r502 / f980a16d
 KB METADATA -->
 
-**Last run:** 2026-12-04T04:05:57Z
+**Last run:** 2026-12-04T16:06:01Z
 **Stage:** 1.86
 **Backend:** stub
 **NUC1 evidence:** consumed
@@ -17,16 +17,16 @@ KB METADATA -->
 ## Queue Summary
 
 - Total tasks: 14
-- NEW: 1
-- PERSISTING: 13
+- NEW: 0
+- PERSISTING: 14
 - RESOLVED (this run): 0
 
 ## Promotion Counts
 
 - **candidate:** 13
-- **emerging:** 0
+- **emerging:** 1
 - **cooling_down:** 0
-- **not_candidate:** 1
+- **not_candidate:** 0
 
 ## Freshness Bands
 
@@ -55,6 +55,7 @@ KB METADATA -->
 
 - **[todo-2026-12-04-001]** NUC1 repo has uncommitted changes: source_review (severity: high, promotion: candidate, fresh)
 - **[todo-2026-12-04-002]** NUC1 repo has uncommitted changes: slimy-harness (severity: high, promotion: candidate, fresh)
+- **[todo-2026-12-04-003]** NUC1 repo has uncommitted changes: c3-path-repair (severity: high, promotion: emerging, fresh)
 - **[todo-2026-12-04-004]** NUC1 repo has uncommitted changes: kb (severity: high, promotion: candidate, fresh)
 - **[todo-2026-12-04-005]** NUC1 repo has uncommitted changes: black-fish-farms-morning-brief (severity: high, promotion: candidate, fresh)
 - **[todo-2026-12-04-006]** NUC1 repo diverged from remote: Slimefun4 (severity: high, promotion: candidate, fresh)
@@ -71,7 +72,7 @@ KB METADATA -->
 
 🔄 [todo-2026-12-04-001] NUC1 repo has uncommitted changes: source_review (high, repo_drift) [candidate] (fresh) — nuc1
 🔄 [todo-2026-12-04-002] NUC1 repo has uncommitted changes: slimy-harness (high, repo_drift) [candidate] (fresh) — nuc1
-✨ [todo-2026-12-04-003] NUC1 repo has uncommitted changes: c3-path-repair (medium, repo_drift) [not_candidate] (fresh) — nuc1
+🔄 [todo-2026-12-04-003] NUC1 repo has uncommitted changes: c3-path-repair (high, repo_drift) [emerging] (fresh) — nuc1
 🔄 [todo-2026-12-04-004] NUC1 repo has uncommitted changes: kb (high, repo_drift) [candidate] (fresh) — nuc1
 🔄 [todo-2026-12-04-005] NUC1 repo has uncommitted changes: black-fish-farms-morning-brief (high, repo_drift) [candidate] (fresh) — nuc1
 🔄 [todo-2026-12-04-006] NUC1 repo diverged from remote: Slimefun4 (high, repo_drift) [candidate] (fresh) — nuc1

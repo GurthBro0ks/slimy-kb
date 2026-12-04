@@ -10,8 +10,8 @@ tags: [compass, relics, farm, push, gene-sim, arena, civ, tech, art, faith, stam
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-04 04:06 UTC (git)
-> Version: r339 / 2fd5d1af
+> Last edited: 2026-12-04 16:05 UTC (git)
+> Version: r340 / f980a16d
 KB METADATA -->
 
 # Compass Relic Guide

@@ -1,20 +1,20 @@
 # NUC1 Current State
 
 > Category: architecture
-> Updated: 2026-12-04T04:05:57Z
+> Updated: 2026-12-04T16:06:01Z
 > Sources: raw/inbox-nuc1/
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-04 04:06 UTC (git)
-> Version: r499 / 2fd5d1af
+> Last edited: 2026-12-04 16:05 UTC (git)
+> Version: r500 / f980a16d
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
 
 ## Host
 - **Hostname:** slimy-nuc1
-- **Last seen:** 20261204T040450Z
+- **Last seen:** 20261204T160451Z
 
 ## Repository Status
 - **Total repos tracked:** 29
@@ -27,7 +27,7 @@ KB METADATA -->
 ## Open Issues (from todo queue)
 - **[HIGH/candidate]** NUC1 repo has uncommitted changes: source_review — repo_drift (fresh)
 - **[HIGH/candidate]** NUC1 repo has uncommitted changes: slimy-harness — repo_drift (fresh)
-- **[MEDIUM/not_candidate]** NUC1 repo has uncommitted changes: c3-path-repair — repo_drift (fresh)
+- **[HIGH/emerging]** NUC1 repo has uncommitted changes: c3-path-repair — repo_drift (fresh)
 - **[HIGH/candidate]** NUC1 repo has uncommitted changes: kb — repo_drift (fresh)
 - **[HIGH/candidate]** NUC1 repo has uncommitted changes: black-fish-farms-morning-brief — repo_drift (fresh)
 - **[HIGH/candidate]** NUC1 repo diverged from remote: Slimefun4 — repo_drift (fresh)
