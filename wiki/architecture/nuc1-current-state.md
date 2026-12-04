@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-03 16:05 UTC (git)
-> Version: r496 / 4d1e388e
+> Version: r497 / 4e425094
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->

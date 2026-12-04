@@ -6,7 +6,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-03 16:05 UTC (git)
-> Version: r482 / 4d1e388e
+> Version: r483 / 4e425094
 KB METADATA -->
 
 ## Purpose
