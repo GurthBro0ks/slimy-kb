@@ -1,15 +1,15 @@
-# Candidate Review Pack — 2026-12-04T16:06:01Z
+# Candidate Review Pack — 2026-12-05T04:05:56Z
 
 > Stage: 1.86
-> Generated: 2026-12-04T16:06:01Z
+> Generated: 2026-12-05T04:05:56Z
 > Purpose: Human review digest for future harness dispatch
 
 **This file does NOT dispatch. It is a review aid.**
 
 ## Summary
 
-- **Candidates:** 13
-- **Emerging:** 1
+- **Candidates:** 14
+- **Emerging:** 0
 - **Cooling down:** 0
 - **Not candidate:** 0
 - **Total in queue:** 14
@@ -24,13 +24,13 @@
 These tasks meet all Stage 1.86 promotion criteria:
 recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
-### [todo-2026-12-04-001] NUC1 repo has uncommitted changes: source_review
+### [todo-2026-12-05-001] NUC1 repo has uncommitted changes: source_review
 
 | Field | Value |
 |-------|-------|
 | Project | source_review |
 | Severity | HIGH (repo_drift) |
-| Persistence | 5x recent / 47x lifetime |
+| Persistence | 5x recent / 48x lifetime |
 | Freshness | fresh |
 | Evidence | raw/inbox-nuc1/ |
 | Dispatch blocker | advisory_only |
@@ -41,13 +41,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Review source_review on NUC1, commit or stash uncommitted work, push if appropriate.
 
-### [todo-2026-12-04-002] NUC1 repo has uncommitted changes: slimy-harness
+### [todo-2026-12-05-002] NUC1 repo has uncommitted changes: slimy-harness
 
 | Field | Value |
 |-------|-------|
 | Project | slimy-harness |
 | Severity | HIGH (repo_drift) |
-| Persistence | 5x recent / 85x lifetime |
+| Persistence | 5x recent / 86x lifetime |
 | Freshness | fresh |
 | Evidence | raw/inbox-nuc1/ |
 | Dispatch blocker | advisory_only |
@@ -58,13 +58,30 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Review slimy-harness on NUC1, commit or stash uncommitted work, push if appropriate.
 
-### [todo-2026-12-04-004] NUC1 repo has uncommitted changes: kb
+### [todo-2026-12-05-003] NUC1 repo has uncommitted changes: c3-path-repair
+
+| Field | Value |
+|-------|-------|
+| Project | c3-path-repair |
+| Severity | HIGH (repo_drift) |
+| Persistence | 3x recent / 3x lifetime |
+| Freshness | fresh |
+| Evidence | raw/inbox-nuc1/ |
+| Dispatch blocker | advisory_only |
+| Actionability | actionable |
+| Source | nuc1 (cross_nuc) |
+
+**Why it matters:** Repo 'c3-path-repair' on NUC1 has uncommitted changes (dirty=true). Risk of work loss or drift.
+
+**Recommended action:** Review c3-path-repair on NUC1, commit or stash uncommitted work, push if appropriate.
+
+### [todo-2026-12-05-004] NUC1 repo has uncommitted changes: kb
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (repo_drift) |
-| Persistence | 5x recent / 188x lifetime |
+| Persistence | 5x recent / 189x lifetime |
 | Freshness | fresh |
 | Evidence | raw/inbox-nuc1/ |
 | Dispatch blocker | advisory_only |
@@ -76,13 +93,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Review kb on NUC1, commit or stash uncommitted work, push if appropriate.
 
-### [todo-2026-12-04-005] NUC1 repo has uncommitted changes: black-fish-farms-morning-brief
+### [todo-2026-12-05-005] NUC1 repo has uncommitted changes: black-fish-farms-morning-brief
 
 | Field | Value |
 |-------|-------|
 | Project | black-fish-farms-morning-brief |
 | Severity | HIGH (repo_drift) |
-| Persistence | 5x recent / 47x lifetime |
+| Persistence | 5x recent / 48x lifetime |
 | Freshness | fresh |
 | Evidence | raw/inbox-nuc1/ |
 | Dispatch blocker | advisory_only |
@@ -93,13 +110,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Review black-fish-farms-morning-brief on NUC1, commit or stash uncommitted work, push if appropriate.
 
-### [todo-2026-12-04-006] NUC1 repo diverged from remote: Slimefun4
+### [todo-2026-12-05-006] NUC1 repo diverged from remote: Slimefun4
 
 | Field | Value |
 |-------|-------|
 | Project | Slimefun4 |
 | Severity | HIGH (repo_drift) |
-| Persistence | 5x recent / 262x lifetime |
+| Persistence | 5x recent / 263x lifetime |
 | Freshness | fresh |
 | Evidence | raw/inbox-nuc1/ |
 | Dispatch blocker | advisory_only |
@@ -110,13 +127,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Review Slimefun4 on NUC1, merge or rebase remote changes, resolve any conflicts.
 
-### [todo-2026-12-04-007] NUC1 repo diverged from remote: slimy-monorepo
+### [todo-2026-12-05-007] NUC1 repo diverged from remote: slimy-monorepo
 
 | Field | Value |
 |-------|-------|
 | Project | slimy-monorepo |
 | Severity | HIGH (repo_drift) |
-| Persistence | 5x recent / 262x lifetime |
+| Persistence | 5x recent / 263x lifetime |
 | Freshness | fresh |
 | Evidence | raw/inbox-nuc1/ |
 | Dispatch blocker | advisory_only |
@@ -128,13 +145,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Review slimy-monorepo on NUC1, merge or rebase remote changes, resolve any conflicts.
 
-### [todo-2026-12-04-008] Resolve 86 orphaned wiki pages
+### [todo-2026-12-05-008] Resolve 86 orphaned wiki pages
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (wiki_gap) |
-| Persistence | 5x recent / 150x lifetime |
+| Persistence | 5x recent / 151x lifetime |
 | Freshness | fresh |
 | Evidence | wiki/_orphans.md |
 | Dispatch blocker | advisory_only |
@@ -146,13 +163,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Review each orphan: add links from related pages, merge into existing articles, or delete if redundant.
 
-### [todo-2026-12-04-009] Review orphaned page: game/30-stone-corrections.md
+### [todo-2026-12-05-009] Review orphaned page: game/30-stone-corrections.md
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (wiki_gap) |
-| Persistence | 5x recent / 170x lifetime |
+| Persistence | 5x recent / 171x lifetime |
 | Freshness | fresh |
 | Evidence | wiki/game/30-stone-corrections.md |
 | Dispatch blocker | advisory_only |
@@ -164,13 +181,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Check if game/30-stone-corrections.md should be linked from related articles or removed.
 
-### [todo-2026-12-04-010] Review orphaned page: game/biozilla-relics.md
+### [todo-2026-12-05-010] Review orphaned page: game/biozilla-relics.md
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (wiki_gap) |
-| Persistence | 5x recent / 170x lifetime |
+| Persistence | 5x recent / 171x lifetime |
 | Freshness | fresh |
 | Evidence | wiki/game/biozilla-relics.md |
 | Dispatch blocker | advisory_only |
@@ -182,13 +199,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Check if game/biozilla-relics.md should be linked from related articles or removed.
 
-### [todo-2026-12-04-011] Review orphaned page: game/compass-guide.md
+### [todo-2026-12-05-011] Review orphaned page: game/compass-guide.md
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (wiki_gap) |
-| Persistence | 5x recent / 170x lifetime |
+| Persistence | 5x recent / 171x lifetime |
 | Freshness | fresh |
 | Evidence | wiki/game/compass-guide.md |
 | Dispatch blocker | advisory_only |
@@ -200,13 +217,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Check if game/compass-guide.md should be linked from related articles or removed.
 
-### [todo-2026-12-04-012] Review orphaned page: game/gear-leveling-guide.md
+### [todo-2026-12-05-012] Review orphaned page: game/gear-leveling-guide.md
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (wiki_gap) |
-| Persistence | 5x recent / 170x lifetime |
+| Persistence | 5x recent / 171x lifetime |
 | Freshness | fresh |
 | Evidence | wiki/game/gear-leveling-guide.md |
 | Dispatch blocker | advisory_only |
@@ -218,13 +235,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Check if game/gear-leveling-guide.md should be linked from related articles or removed.
 
-### [todo-2026-12-04-013] Review orphaned page: game/glorium-guide.md
+### [todo-2026-12-05-013] Review orphaned page: game/glorium-guide.md
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (wiki_gap) |
-| Persistence | 5x recent / 170x lifetime |
+| Persistence | 5x recent / 171x lifetime |
 | Freshness | fresh |
 | Evidence | wiki/game/glorium-guide.md |
 | Dispatch blocker | advisory_only |
@@ -236,13 +253,13 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 
 **Recommended action:** Check if game/glorium-guide.md should be linked from related articles or removed.
 
-### [todo-2026-12-04-014] NUC1 KB has uncommitted changes
+### [todo-2026-12-05-014] NUC1 KB has uncommitted changes
 
 | Field | Value |
 |-------|-------|
 | Project | kb |
 | Severity | HIGH (repo_drift) |
-| Persistence | 5x recent / 188x lifetime |
+| Persistence | 5x recent / 189x lifetime |
 | Freshness | fresh |
 | Evidence | raw/inbox-nuc1/ |
 | Dispatch blocker | advisory_only |
@@ -253,15 +270,6 @@ recent evidence (3+ in last 5 runs), fresh/aging evidence, medium+ severity.
 **Why it matters:** The kb repo on NUC1 is dirty — there are uncommitted changes that may need to be merged.
 
 **Recommended action:** Coordinate with NUC1 to push or transfer the uncommitted KB changes, then reconcile.
-
-## Emerging — Close but Not Ready
-
-### [todo-2026-12-04-003] NUC1 repo has uncommitted changes: c3-path-repair
-
-- **Project:** c3-path-repair | **Severity:** HIGH | **Freshness:** fresh
-- **Persistence:** 2x recent / 2x lifetime
-- **What would promote:** more recent runs OR fresher evidence files
-- **Why it matters:** Repo 'c3-path-repair' on NUC1 has uncommitted changes (dirty=true). Risk of work loss or drift.
 
 ---
 _Stage 1.86 — advisory only. Candidate status is advisory only, dispatch blocked by `advisory_only`._
