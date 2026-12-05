@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-05 04:05 UTC (git)
-> Version: r489 / 01db79f0
+> Last edited: 2026-12-05 04:06 UTC (git)
+> Version: r490 / 37b61e38
 KB METADATA -->
 
 Full mirror of wshobson/agents — the Claude Code plugin marketplace. Archived and not actively used on NUC2.

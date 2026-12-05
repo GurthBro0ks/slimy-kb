@@ -2,8 +2,8 @@
 > Quick-lookup flat list of all concepts. Auto-maintained.
 
 <!-- KB METADATA
-> Last edited: 2026-12-05 04:05 UTC (git)
-> Version: r498 / 01db79f0
+> Last edited: 2026-12-05 04:06 UTC (git)
+> Version: r499 / 37b61e38
 KB METADATA -->
 
 - Agent session contract
