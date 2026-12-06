@@ -10,8 +10,8 @@ tags: [relic]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-06 04:05 UTC (git)
-> Version: r324 / 32f33ada
+> Last edited: 2026-12-06 04:06 UTC (git)
+> Version: r325 / e2a297a9
 KB METADATA -->
 
 # Thread June 2025 Changes
