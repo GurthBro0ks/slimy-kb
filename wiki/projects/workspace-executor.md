@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-06 16:07 UTC (git)
-> Version: r496 / 516b1fc2
+> Last edited: 2026-12-06 20:23 UTC (git)
+> Version: r497 / c5fa4498
 KB METADATA -->
 
 OpenClaw workspace executor — the execution-focused subagent in the OpenCLAW agent hierarchy. Handles task execution, session management, memory protocols, heartbeat scheduling, and group chat safety. Part of the .openclaw agent framework.

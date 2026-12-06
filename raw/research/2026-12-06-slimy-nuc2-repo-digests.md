@@ -1,7 +1,7 @@
-# NUC2 Repo Digests — 2026-12-06T16:07:32Z
+# NUC2 Repo Digests — 2026-12-06T20:24:17Z
 
 **Host:** slimy-nuc2
-**Timestamp:** 2026-12-06T16:07:32Z
+**Timestamp:** 2026-12-06T20:24:17Z
 
 ## agents-backup-full
 - **Path:** `/home/slimy/agents-backup-full`
@@ -19,8 +19,8 @@
 - **Path:** `/home/slimy/kb`
 - **Git:** True
 - **Branch:** main
-- **Commit:** dc84d3b9
-- **Subject:** kb: maintenance run 2026-12-06-1606 from slimy-nuc2
+- **Commit:** c5fa4498
+- **Subject:** kb: maintenance run 2026-12-06-2023 from slimy-nuc2
 - **Dirty:** True
 - **Origin:** git@github.com:GurthBro0ks/slimy-kb.git
 

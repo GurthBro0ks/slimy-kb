@@ -1,13 +1,13 @@
 # NUC1 Current State
 
 > Category: architecture
-> Updated: 2026-12-06T16:07:33Z
+> Updated: 2026-12-06T20:24:17Z
 > Sources: raw/inbox-nuc1/
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-06 16:07 UTC (git)
-> Version: r509 / 516b1fc2
+> Last edited: 2026-12-06 20:23 UTC (git)
+> Version: r510 / c5fa4498
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->

@@ -1,26 +1,26 @@
 # NUC2 Current State
 
 > Category: architecture
-> Updated: 2026-12-06T16:07:33Z
+> Updated: 2026-12-06T20:24:17Z
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-06 16:07 UTC (git)
-> Version: r508 / 516b1fc2
+> Last edited: 2026-12-06 20:23 UTC (git)
+> Version: r509 / c5fa4498
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
 
 ## Host
 - **Hostname:** slimy-nuc2
-- **Last updated:** 2026-12-06T16:07:33Z
+- **Last updated:** 2026-12-06T20:24:17Z
 
 ## Active Services
 - - pm2: not available
 
 ## Network Ports
-- `LISTEN 0      511                                   0.0.0.0:3000       0.0.0.0:*`
 - `LISTEN 0      128                                   0.0.0.0:3850       0.0.0.0:*`
+- `LISTEN 0      511                                   0.0.0.0:3000       0.0.0.0:*`
 - `LISTEN 0      200                                 127.0.0.1:5432       0.0.0.0:*`
 - `LISTEN 0      128                                 127.0.0.1:3307       0.0.0.0:*`
 - `LISTEN 0      128                                     [::1]:3307          [::]:*`
