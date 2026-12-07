@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-06 20:23 UTC (git)
-> Version: r503 / c5fa4498
+> Last edited: 2026-12-06 20:24 UTC (git)
+> Version: r504 / f9b85dad
 KB METADATA -->
 
 SlimyAI is split across NUC1 and NUC2 with clear service boundaries.
