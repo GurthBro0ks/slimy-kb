@@ -6,7 +6,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-07 08:23 UTC (git)
-> Version: r506 / 10d01287
+> Version: r507 / 4868200c
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->

@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-07 08:23 UTC (git)
-> Version: r498 / 10d01287
+> Version: r499 / 4868200c
 KB METADATA -->
 
 This project packages focused plugins, specialized agents, skills, and workflow orchestrators for Claude Code operations.

@@ -11,7 +11,7 @@ tags: [soul,glorium,minion,cabin,civ,rush,crit,orange]
 
 <!-- KB METADATA
 > Last edited: 2026-12-07 08:23 UTC (git)
-> Version: r330 / 10d01287
+> Version: r331 / 4868200c
 KB METADATA -->
 
 # Thread Tips And Tricks

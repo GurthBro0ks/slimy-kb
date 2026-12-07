@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-07 08:23 UTC (git)
-> Version: r500 / 10d01287
+> Version: r501 / 4868200c
 KB METADATA -->
 
 This pattern separates short-term logs from durable knowledge.

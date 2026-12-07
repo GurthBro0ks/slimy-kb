@@ -5,7 +5,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-07 08:23 UTC (git)
-> Version: r498 / 10d01287
+> Version: r499 / 4868200c
 KB METADATA -->
 
 ## The 9 Page Types

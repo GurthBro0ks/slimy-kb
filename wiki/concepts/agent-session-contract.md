@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-07 08:23 UTC (git)
-> Version: r499 / 10d01287
+> Version: r500 / 4868200c
 KB METADATA -->
 
 This concept defines the non-negotiable working contract used across SlimyAI repos.
