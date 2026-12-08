@@ -10,8 +10,8 @@ tags: [relic,glorium,minion,civ]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-08 08:24 UTC (git)
-> Version: r335 / 1563ac88
+> Last edited: 2026-12-08 20:23 UTC (git)
+> Version: r336 / c6db4cd6
 KB METADATA -->
 
 # Thread Concerting Tier List
