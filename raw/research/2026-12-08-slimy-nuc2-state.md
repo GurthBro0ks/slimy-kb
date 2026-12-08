@@ -37,3 +37,27 @@ LISTEN 0      128                                     [::1]:3307          [::]:*
 ## Disk Usage (KB-relevant paths)
 
 36M	/home/slimy/kb
+78G	/home/slimy
+- /home/slimy: (unable to measure)
+
+## Uptime
+
+ 08:24:03 up 1 day, 12:06,  5 users,  load average: 1.15, 0.54, 0.42
+
+## KB Git Status
+
+ M raw/research/2026-12-08-slimy-nuc2-state.md
+- ahead: 0
+- behind: 0
+
+## KB Health Snapshot
+
+- orphans (total): 86
+- weak-links (total): 8
+
+## KB Raw Files (recent, 48h)
+
+- 16 raw/*.md files modified in last 48h
+
+## Vault Sync Status
+

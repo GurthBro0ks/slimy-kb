@@ -1,23 +1,23 @@
 # NUC1 Current State
 
 > Category: architecture
-> Updated: 2026-12-07T20:24:16Z
+> Updated: 2026-12-08T08:24:03Z
 > Sources: raw/inbox-nuc1/
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-07 20:24 UTC (git)
-> Version: r515 / 9f1942c2
+> Last edited: 2026-12-08 08:23 UTC (git)
+> Version: r516 / 251e885c
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
 
 ## Host
 - **Hostname:** slimy-nuc1
-- **Last seen:** 20261207T160501Z
+- **Last seen:** 20261208T040501Z
 
 ## Repository Status
-- **Total repos tracked:** 29
+- **Total repos tracked:** 30
 - **Dirty (uncommitted changes):** source_review, slimy-harness, c3-path-repair, kb, black-fish-farms-morning-brief
 - **Diverged (ahead + behind remote):** Slimefun4, slimy-monorepo
 
