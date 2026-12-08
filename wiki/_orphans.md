@@ -1,11 +1,11 @@
 # Orphaned Pages
 
 > Pages with zero inbound links from other non-index wiki pages.
-> Generated: 2026-12-07T20:23:16Z by kb-lint.sh
+> Generated: 2026-12-08T08:23:16Z by kb-lint.sh
 
 <!-- KB METADATA
-> Last edited: 2026-12-07 20:23 UTC (git)
-> Version: r515 / 981ba09c
+> Last edited: 2026-12-07 20:24 UTC (git)
+> Version: r516 / 9f1942c2
 KB METADATA -->
 
 **Total orphans: 43**
