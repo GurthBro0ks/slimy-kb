@@ -10,8 +10,8 @@ tags: []
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-08 20:23 UTC (git)
-> Version: r336 / c6db4cd6
+> Last edited: 2026-12-08 20:24 UTC (git)
+> Version: r337 / 107d46af
 KB METADATA -->
 
 # Thread Calculating Elemental Damage
