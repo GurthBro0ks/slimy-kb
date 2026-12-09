@@ -10,8 +10,8 @@ tags: [minions, gear, rocket-cabin, species-war, minion-sim, zombie, angel, demo
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-08 20:24 UTC (git)
-> Version: r359 / 107d46af
+> Last edited: 2026-12-09 08:23 UTC (git)
+> Version: r360 / 4e07c049
 KB METADATA -->
 
 # Minion Gear and Army Composition Guide
