@@ -10,8 +10,8 @@ tags: [push,arena,gear,apostle,organ,crit,orange]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-10 07:40 UTC (git)
-> Version: r342 / 027d8782
+> Last edited: 2026-12-10 07:41 UTC (git)
+> Version: r343 / 76f7b8bc
 KB METADATA -->
 
 # Thread Organs
