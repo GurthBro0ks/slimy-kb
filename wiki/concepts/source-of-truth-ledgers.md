@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-09 19:40 UTC (git)
-> Version: r510 / 927a2631
+> Last edited: 2026-12-09 19:41 UTC (git)
+> Version: r511 / 5c62c4c6
 KB METADATA -->
 
 SlimyAI operations rely on three ledgers that must remain current every session.

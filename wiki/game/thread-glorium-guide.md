@@ -10,8 +10,8 @@ tags: [relic,farm,push,glorium,fervor,biome,apostle,rift]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-09 19:40 UTC (git)
-> Version: r340 / 927a2631
+> Last edited: 2026-12-09 19:41 UTC (git)
+> Version: r341 / 5c62c4c6
 KB METADATA -->
 
 # Thread Glorium Guide
