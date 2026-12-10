@@ -6,8 +6,8 @@
 > Status: reviewed
 
 <!-- KB METADATA
-> Last edited: 2026-12-10 07:41 UTC (git)
-> Version: r513 / 76f7b8bc
+> Last edited: 2026-12-10 19:40 UTC (git)
+> Version: r514 / ac3b03b2
 KB METADATA -->
 
 A truth gate is the required verification set that proves a change is actually done.
