@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-11 07:40 UTC (git)
-> Version: r518 / a11d97fc
+> Last edited: 2026-12-11 07:41 UTC (git)
+> Version: r519 / 6056d25a
 KB METADATA -->
 
 This article defines the end-to-end workflow for how SlimyAI knowledge is captured, compiled, queried, and synchronized across NUC1/NUC2.
