@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-10 19:40 UTC (git)
-> Version: r516 / ac3b03b2
+> Last edited: 2026-12-10 19:41 UTC (git)
+> Version: r517 / 82818374
 KB METADATA -->
 
 Slimy Chat is a Revolt-based self-hosted chat platform at chat.slimyai.xyz. Invite-only registration with email verification.
