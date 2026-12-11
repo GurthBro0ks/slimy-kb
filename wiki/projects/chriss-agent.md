@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-11 07:41 UTC (git)
-> Version: r515 / 6056d25a
+> Last edited: 2026-12-11 19:40 UTC (git)
+> Version: r516 / a45a230f
 KB METADATA -->
 
 Chriss Agent is a webhook bridge service running on NUC2, providing a Python-based HTTP bridge on port 3850.

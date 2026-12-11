@@ -16,8 +16,8 @@ aliases: ["clawd", "OpenCLAW daemon"]
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-11 07:41 UTC (git)
-> Version: r469 / 6056d25a
+> Last edited: 2026-12-11 19:40 UTC (git)
+> Version: r470 / a45a230f
 KB METADATA -->
 
 Clawd is the OpenCLAW daemon on NUC1 — the workspace governance agent responsible for autonomous task execution, memory management, and lifecycle coordination of the `.openclaw` agent framework.
