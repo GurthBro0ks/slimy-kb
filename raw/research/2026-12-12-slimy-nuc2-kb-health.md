@@ -1,13 +1,13 @@
 # KB Health Snapshot
 
-**Timestamp:** 2026-12-12T07:41:07Z
+**Timestamp:** 2026-12-12T19:41:09Z
 **Host:** slimy-nuc2
 
 ## File Counts
 
 - wiki/*.md (articles): 2
 - wiki/_*.md (meta): 9
-- raw/**/*.md: 1020
+- raw/**/*.md: 1023
 - output/*.md: 96
 
 ## Index Files
@@ -29,17 +29,17 @@
 
 ## Log Recent Entries (last 5)
 
-- [2026-12-11 07:40] maintenance | 12h maintenance run
-- [2026-12-11 07:41] wiki_manager | stage1.86 todo queue generation
 - [2026-12-11 19:40] maintenance | 12h maintenance run
 - [2026-12-11 19:41] wiki_manager | stage1.86 todo queue generation
 - [2026-12-12 07:40] maintenance | 12h maintenance run
+- [2026-12-12 07:41] wiki_manager | stage1.86 todo queue generation
+- [2026-12-12 19:40] maintenance | 12h maintenance run
 
 ## Recent Output Files (48h)
 
-- candidate_review_pack.md (2026-12-11 19:40)
-- harness_candidates.md (2026-12-11 19:40)
-- todo_queue.md (2026-12-11 19:40)
+- candidate_review_pack.md (2026-12-12 07:41)
+- harness_candidates.md (2026-12-12 07:41)
+- todo_queue.md (2026-12-12 07:41)
 
 ## Compile Candidates
 
@@ -47,9 +47,14 @@
 
 ## NUC1 Inbox
 
-- inbox-nuc1 files: 727
+- inbox-nuc1 files: 732
   - /home/slimy/kb/raw/inbox-nuc1/2026-12-11-nuc1-gear-digest.json
+  - /home/slimy/kb/raw/inbox-nuc1/2026-12-12-nuc1-repos.md
+  - /home/slimy/kb/raw/inbox-nuc1/2026-12-12-nuc1-gear-digest.json
+  - /home/slimy/kb/raw/inbox-nuc1/2026-12-12-nuc1-state.md
   - /home/slimy/kb/raw/inbox-nuc1/2026-12-11-nuc1-repos.json
+  - /home/slimy/kb/raw/inbox-nuc1/2026-12-12-nuc1-repos.json
+  - /home/slimy/kb/raw/inbox-nuc1/2026-12-12-nuc1-gear-digest.md
   - /home/slimy/kb/raw/inbox-nuc1/2026-12-11-nuc1-repos.md
   - /home/slimy/kb/raw/inbox-nuc1/2026-12-11-nuc1-gear-digest.md
   - /home/slimy/kb/raw/inbox-nuc1/2026-12-11-nuc1-state.md

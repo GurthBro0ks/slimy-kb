@@ -1,20 +1,20 @@
 # NUC1 Current State
 
 > Category: architecture
-> Updated: 2026-12-12T07:41:07Z
+> Updated: 2026-12-12T19:41:09Z
 > Sources: raw/inbox-nuc1/
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-12 07:41 UTC (git)
-> Version: r533 / 259e0c8a
+> Last edited: 2026-12-12 19:40 UTC (git)
+> Version: r534 / 2c8ff4db
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
 
 ## Host
 - **Hostname:** slimy-nuc1
-- **Last seen:** 20261211T230909Z
+- **Last seen:** 20261212T110914Z
 
 ## Repository Status
 - **Total repos tracked:** 30
@@ -25,14 +25,14 @@ KB METADATA -->
 - _(none detected in this digest)_
 
 ## Open Issues (from todo queue)
-- **[HIGH/candidate]** NUC1 repo has uncommitted changes: source_review — repo_drift (aging)
-- **[HIGH/candidate]** NUC1 repo has uncommitted changes: slimy-harness — repo_drift (aging)
-- **[HIGH/candidate]** NUC1 repo has uncommitted changes: c3-path-repair — repo_drift (aging)
-- **[HIGH/candidate]** NUC1 repo has uncommitted changes: kb — repo_drift (aging)
-- **[HIGH/candidate]** NUC1 repo has uncommitted changes: black-fish-farms-morning-brief — repo_drift (aging)
-- **[HIGH/candidate]** NUC1 repo diverged from remote: Slimefun4 — repo_drift (aging)
-- **[HIGH/candidate]** NUC1 repo diverged from remote: slimy-monorepo — repo_drift (aging)
-- **[HIGH/candidate]** NUC1 KB has uncommitted changes — repo_drift (aging)
+- **[HIGH/candidate]** NUC1 repo has uncommitted changes: source_review — repo_drift (fresh)
+- **[HIGH/candidate]** NUC1 repo has uncommitted changes: slimy-harness — repo_drift (fresh)
+- **[HIGH/candidate]** NUC1 repo has uncommitted changes: c3-path-repair — repo_drift (fresh)
+- **[HIGH/candidate]** NUC1 repo has uncommitted changes: kb — repo_drift (fresh)
+- **[HIGH/candidate]** NUC1 repo has uncommitted changes: black-fish-farms-morning-brief — repo_drift (fresh)
+- **[HIGH/candidate]** NUC1 repo diverged from remote: Slimefun4 — repo_drift (fresh)
+- **[HIGH/candidate]** NUC1 repo diverged from remote: slimy-monorepo — repo_drift (fresh)
+- **[HIGH/candidate]** NUC1 KB has uncommitted changes — repo_drift (fresh)
 
 <!-- END MACHINE MANAGED -->
 
