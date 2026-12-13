@@ -11,7 +11,7 @@ tags: [organs, arena, push, dominating, gene-sim, apostle, purge, revive, cosmos
 
 <!-- KB METADATA
 > Last edited: 2026-12-13 07:40 UTC (git)
-> Version: r376 / 079c8747
+> Version: r377 / 81ef64a1
 KB METADATA -->
 
 # Organs Setup Guide

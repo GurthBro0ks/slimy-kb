@@ -11,7 +11,7 @@ tags: [relic,clam,arena,soul,organ,brain,minion]
 
 <!-- KB METADATA
 > Last edited: 2026-12-13 07:40 UTC (git)
-> Version: r354 / 079c8747
+> Version: r355 / 81ef64a1
 KB METADATA -->
 
 # Thread Minion Talents
