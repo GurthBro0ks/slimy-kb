@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-13 09:13 UTC (git)
-> Version: r524 / 3c8cdbdf
+> Last edited: 2026-12-13 09:14 UTC (git)
+> Version: r525 / e0d16602
 KB METADATA -->
 
 This project packages focused plugins, specialized agents, skills, and workflow orchestrators for Claude Code operations.
