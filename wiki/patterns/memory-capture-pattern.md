@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-13 09:14 UTC (git)
-> Version: r527 / e0d16602
+> Last edited: 2026-12-13 21:13 UTC (git)
+> Version: r528 / 273f21b4
 KB METADATA -->
 
 This pattern separates short-term logs from durable knowledge.
