@@ -6,8 +6,8 @@
 > Status: reviewed
 
 <!-- KB METADATA
-> Last edited: 2026-12-14 09:13 UTC (git)
-> Version: r531 / 16b57549
+> Last edited: 2026-12-14 21:13 UTC (git)
+> Version: r532 / 40c69325
 KB METADATA -->
 
 Server-side automation scripts that maintain the Obsidian vault on NUC2. These scripts are the glue between human capture and the canonical KB — they generate daily notes, operator checklists, AI recommendations, and handle idea ingestion.
