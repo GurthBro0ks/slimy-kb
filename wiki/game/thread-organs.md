@@ -11,7 +11,7 @@ tags: [push,arena,gear,apostle,organ,crit,orange]
 
 <!-- KB METADATA
 > Last edited: 2026-12-13 21:13 UTC (git)
-> Version: r358 / 273f21b4
+> Version: r359 / ae6c9399
 KB METADATA -->
 
 # Thread Organs
