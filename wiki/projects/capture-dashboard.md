@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-13 21:13 UTC (git)
-> Version: r527 / ae6c9399
+> Last edited: 2026-12-14 09:13 UTC (git)
+> Version: r528 / bbc7a2af
 KB METADATA -->
 
 Capture Dashboard is the Obsidian operator intake surface. It maps vault folders to capture types and provides quick-action links for the full ingest-compile-sync cycle.
