@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-14 21:13 UTC (git)
-> Version: r534 / 40c69325
+> Version: r535 / 4c699ed2
 KB METADATA -->
 
 Slimy KB is the SlimyAI knowledge base — a git-based, cross-NUC synced wiki with a raw-to-compiled build pipeline and CLI tooling.
