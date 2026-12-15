@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-15 09:13 UTC (git)
-> Version: r535 / 7fe7dd2e
+> Version: r536 / 5ba4adc0
 KB METADATA -->
 
 Slimyai Setup is the **deprecated JS Discord bot** (GurthBro0ks/slimyai_setup). It has been superseded by `slimy-bot-v2` in the slimy-monorepo and is **not running on any NUC**.

@@ -11,7 +11,7 @@ tags: [relic,compass,farm,push,arena,organ,brain,civ]
 
 <!-- KB METADATA
 > Last edited: 2026-12-15 09:13 UTC (git)
-> Version: r364 / 7fe7dd2e
+> Version: r365 / 5ba4adc0
 KB METADATA -->
 
 # Thread Compass Guide
