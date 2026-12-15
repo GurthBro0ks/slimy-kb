@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-15 09:13 UTC (git)
-> Version: r534 / 5ba4adc0
+> Last edited: 2026-12-15 21:13 UTC (git)
+> Version: r535 / 5f48341b
 KB METADATA -->
 
 Mailbox NUC Comms is the git-based inter-NUC communication transport used to push machine reports from NUC1 to NUC2 for ingest.

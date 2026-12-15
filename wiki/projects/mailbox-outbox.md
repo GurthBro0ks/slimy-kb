@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-15 09:13 UTC (git)
-> Version: r536 / 5ba4adc0
+> Last edited: 2026-12-15 21:13 UTC (git)
+> Version: r537 / 5f48341b
 KB METADATA -->
 
 NUC communication module — message outbox for inter-NUC communication via SSH/git-based sync. NUC1 push side of the mailbox transport.
