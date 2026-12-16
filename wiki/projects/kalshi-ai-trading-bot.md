@@ -6,7 +6,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-16 09:13 UTC (git)
-> Version: r537 / 7810343b1
+> Version: r538 / d763b6da8
 KB METADATA -->
 
 Autonomous trading bot for Kalshi prediction markets powered by a five-model AI ensemble. Five LLMs debate every trade; system only enters when they agree. Ships with discipline systems (category scoring, portfolio enforcement, risk guardrails).

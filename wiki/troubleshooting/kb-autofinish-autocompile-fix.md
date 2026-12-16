@@ -8,7 +8,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-16 09:13 UTC (git)
-> Version: r554 / 7810343b1
+> Version: r555 / d763b6da8
 KB METADATA -->
 
 Fix for the KB write-through automation where `slimy-agent-finish.sh` left raw files uncommitted and `kb-compile-if-needed.sh` only wrote prompt files without triggering actual wiki compilation.
