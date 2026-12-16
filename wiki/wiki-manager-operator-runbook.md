@@ -6,7 +6,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-15 21:13 UTC (git)
-> Version: r535 / 5f48341b
+> Version: r536 / b08c2b401
 KB METADATA -->
 
 This runbook describes the wiki-manager system on NUC2 — what runs automatically, what it produces, and how to interpret the outputs.
