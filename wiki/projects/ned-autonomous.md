@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-16 09:13 UTC (git)
-> Version: r545 / d763b6da8
+> Last edited: 2026-12-16 21:13 UTC (git)
+> Version: r546 / 62520f986
 KB METADATA -->
 
 Ned-Autonomous is the PM2-managed core autonomous orchestrator on NUC1, running the `agent-loop` process.
