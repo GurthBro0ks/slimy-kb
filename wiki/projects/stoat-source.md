@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-15 21:13 UTC (git)
-> Version: r539 / b08c2b401
+> Last edited: 2026-12-16 09:13 UTC (git)
+> Version: r540 / 7810343b1
 KB METADATA -->
 
 Rust-based backend services for the Revolt/Stoat chat platform. Powers the slimy-chat Docker stack — the 16-container self-hosted chat system at chat.slimyai.xyz on NUC1.

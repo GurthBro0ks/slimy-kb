@@ -38,3 +38,27 @@ LISTEN 0      4096   [fd7a:115c:a1e0::5737:773e]%tailscale0:443           [::]:*
 
 57M	/home/slimy/kb
 - /home/slimy/kb: (unable to measure)
+81G	/home/slimy
+- /home/slimy: (unable to measure)
+
+## Uptime
+
+ 09:13:36 up 3 days, 5 min,  6 users,  load average: 1.37, 0.74, 0.61
+
+## KB Git Status
+
+ M raw/research/2026-12-16-slimy-nuc2-state.md
+- ahead: 0
+- behind: 0
+
+## KB Health Snapshot
+
+- orphans (total): 86
+- weak-links (total): 8
+
+## KB Raw Files (recent, 48h)
+
+- 13 raw/*.md files modified in last 48h
+
+## Vault Sync Status
+
