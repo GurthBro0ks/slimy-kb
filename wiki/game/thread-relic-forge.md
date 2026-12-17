@@ -11,7 +11,7 @@ tags: [relic,farm,soul,minion,cabin,rift,unispark,stamps]
 
 <!-- KB METADATA
 > Last edited: 2026-12-17 09:13 UTC (git)
-> Version: r372 / 0729d7d2f
+> Version: r373 / 5ae4cd99f
 KB METADATA -->
 
 # Thread Relic Forge
