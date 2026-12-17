@@ -6,8 +6,8 @@
 > Status: reviewed
 
 <!-- KB METADATA
-> Last edited: 2026-12-17 09:13 UTC (git)
-> Version: r505 / 5ae4cd99f
+> Last edited: 2026-12-17 21:13 UTC (git)
+> Version: r506 / 6e98a89a4
 KB METADATA -->
 
 Fix for certbot ACME challenge failures when nginx proxies `/.well-known/acme-challenge/` to Next.js, which redirects to `/login`.

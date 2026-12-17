@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-17 09:13 UTC (git)
-> Version: r541 / 5ae4cd99f
+> Last edited: 2026-12-17 21:13 UTC (git)
+> Version: r542 / 6e98a89a4
 KB METADATA -->
 
 Operator Console is the NUC2 KB operations decision tree. Run steps in order — each step is blocking until resolved.
