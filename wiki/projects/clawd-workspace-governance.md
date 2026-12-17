@@ -16,8 +16,8 @@ aliases: ["clawd-workspace-governance", "openclaw memory governance"]
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-16 21:13 UTC (git)
-> Version: r496 / 75fa5cc6d
+> Last edited: 2026-12-17 09:13 UTC (git)
+> Version: r497 / 0729d7d2f
 KB METADATA -->
 
 Memory and session governance model for Clawd and the OpenCLAW workspace agents. Defines the two-tier memory architecture, session isolation rules, and continuity strategy for agents that restart fresh each session.
