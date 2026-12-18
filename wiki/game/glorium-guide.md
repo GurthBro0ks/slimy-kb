@@ -27,8 +27,8 @@ Step-by-step strategy to maximize glorium income using priest/devotee skill poin
 > The second relic slot alone provides roughly **20% more glorium per biome**, even without focusing on boost stats.
 
 <!-- KB METADATA
-> Last edited: 2026-12-17 21:13 UTC (git)
-> Version: r396 / 6e98a89a4
+> Last edited: 2026-12-17 21:14 UTC (git)
+> Version: r397 / 07a1eab6b
 KB METADATA -->
 
 ## Step 2: Min-Max Glorium Farming (38k Fervor Strategy)
