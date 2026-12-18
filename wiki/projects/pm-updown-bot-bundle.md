@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-18 09:13 UTC (git)
-> Version: r548 / f96e999e7
+> Last edited: 2026-12-18 21:13 UTC (git)
+> Version: r549 / 70f7e7814
 KB METADATA -->
 
 This bundle hosts trading bot strategy code, venue connectors, and operations scripts.
