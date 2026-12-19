@@ -4,8 +4,8 @@
 > Generated: 2026-12-19T21:13:07Z by kb-lint.sh
 
 <!-- KB METADATA
-> Last edited: 2026-12-19 09:13 UTC (git)
-> Version: r563 / f0391d4fc
+> Last edited: 2026-12-19 21:13 UTC (git)
+> Version: r564 / ca56d328f
 KB METADATA -->
 
 **Total weak links: 8**

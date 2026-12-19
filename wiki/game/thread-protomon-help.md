@@ -10,8 +10,8 @@ tags: [apostle,rush,crit]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-19 09:13 UTC (git)
-> Version: r381 / f0391d4fc
+> Last edited: 2026-12-19 21:13 UTC (git)
+> Version: r382 / ca56d328f
 KB METADATA -->
 
 # Thread Protomon Help
