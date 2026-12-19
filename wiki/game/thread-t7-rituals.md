@@ -11,7 +11,7 @@ tags: []
 
 <!-- KB METADATA
 > Last edited: 2026-12-18 21:13 UTC (git)
-> Version: r378 / 70f7e7814
+> Version: r379 / 782d87f5d
 KB METADATA -->
 
 # Thread T7 Rituals

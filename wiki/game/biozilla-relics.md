@@ -11,7 +11,7 @@ tags: [biozilla, relics, dung-beetle, goldfish, clam, hamster, mantis, fame, civ
 
 <!-- KB METADATA
 > Last edited: 2026-12-18 21:13 UTC (git)
-> Version: r400 / 70f7e7814
+> Version: r401 / 782d87f5d
 KB METADATA -->
 
 # Biozilla Relic Guide
