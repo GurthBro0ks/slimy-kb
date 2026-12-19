@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-19 09:13 UTC (git)
-> Version: r550 / a15e8dde4
+> Version: r551 / f0391d4fc
 KB METADATA -->
 
 Apify-based market data scraping tool for the trading pipeline. Currently in MAINTENANCE/IDLE status — not actively deployed or running.
