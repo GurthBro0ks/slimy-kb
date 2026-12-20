@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-19 21:13 UTC (git)
-> Version: r551 / 07252215a
+> Last edited: 2026-12-20 09:13 UTC (git)
+> Version: r552 / 0ede4aed7
 KB METADATA -->
 
 Anomalies and discrepancies found during NUC1 project discovery (2026-04-05).
