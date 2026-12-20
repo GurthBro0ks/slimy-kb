@@ -10,8 +10,8 @@ tags: [relic,apostle,tech,orange]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-20 09:13 UTC (git)
-> Version: r385 / 23bc7dd17
+> Last edited: 2026-12-20 21:13 UTC (git)
+> Version: r386 / 51273de08
 KB METADATA -->
 
 # Thread Leadership
