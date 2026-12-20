@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-20 09:13 UTC (git)
-> Version: r558 / 0ede4aed7
+> Version: r559 / 23bc7dd17
 KB METADATA -->
 
 This article maps where SlimyAI harness components live, who owns them at runtime, and how host-local vs shared controls interact.
