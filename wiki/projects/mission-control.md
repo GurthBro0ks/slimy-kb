@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-21 09:13 UTC (git)
-> Version: r564 / ae19c2bfc
+> Last edited: 2026-12-21 21:13 UTC (git)
+> Version: r565 / 9e1f9c617
 KB METADATA -->
 
 Mission Control is a coordination surface for tasks, agents, comms, calendar, memory, and webhook-triggered workflows.

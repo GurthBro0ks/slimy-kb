@@ -1,14 +1,14 @@
 # Wiki Manager Status
 
 > Category: concepts
-> Updated: 2026-12-21T09:13:25Z
+> Updated: 2026-12-21T21:13:24Z
 
 <!-- KB METADATA
-> Last edited: 2026-12-21 09:13 UTC (git)
-> Version: r573 / ae19c2bfc
+> Last edited: 2026-12-21 21:13 UTC (git)
+> Version: r574 / 9e1f9c617
 KB METADATA -->
 
-**Last run:** 2026-12-21T09:13:25Z
+**Last run:** 2026-12-21T21:13:24Z
 **Stage:** 1.86
 **Backend:** stub
 **NUC1 evidence:** consumed
