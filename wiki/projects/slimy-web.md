@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-21 09:13 UTC (git)
-> Version: r558 / 7297d3920
+> Version: r559 / ae19c2bfc
 KB METADATA -->
 
 Slimy Web is the Next.js front-end with role-aware routing, API proxies, and docs integration.
