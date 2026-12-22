@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-22 09:13 UTC (git)
-> Version: r561 / ccce386e3
+> Last edited: 2026-12-22 21:13 UTC (git)
+> Version: r562 / 5cf3d1f1f
 KB METADATA -->
 
 This article documents the active SlimyAI web login/session architecture and explicitly separates canonical behavior from legacy or unclear paths.
