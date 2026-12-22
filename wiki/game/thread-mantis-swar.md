@@ -10,8 +10,8 @@ tags: [hamster,mantis,orange]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-21 21:13 UTC (git)
-> Version: r391 / 605bd7501
+> Last edited: 2026-12-22 09:13 UTC (git)
+> Version: r392 / 460224b95
 KB METADATA -->
 
 # Thread Mantis Swar
