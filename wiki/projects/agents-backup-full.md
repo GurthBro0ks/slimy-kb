@@ -6,7 +6,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-21 21:13 UTC (git)
-> Version: r559 / 9e1f9c617
+> Version: r560 / 605bd7501
 KB METADATA -->
 
 Full mirror of wshobson/agents — the Claude Code plugin marketplace. Archived and not actively used on NUC2.

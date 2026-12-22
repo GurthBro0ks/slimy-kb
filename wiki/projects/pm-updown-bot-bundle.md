@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-21 21:13 UTC (git)
-> Version: r561 / 9e1f9c617
+> Version: r562 / 605bd7501
 KB METADATA -->
 
 This bundle hosts trading bot strategy code, venue connectors, and operations scripts.
