@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-24 09:13 UTC (git)
-> Version: r568 / 209779f37
+> Last edited: 2026-12-24 09:14 UTC (git)
+> Version: r569 / 43954c746
 KB METADATA -->
 
 Obsidian Headless Sync is the sole PM2-managed process on NUC2, providing vault synchronization for Obsidian notes.

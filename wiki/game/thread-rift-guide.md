@@ -10,8 +10,8 @@ tags: [farm,gear,apostle,minion,rift,rush,orange]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-24 09:13 UTC (git)
-> Version: r400 / 209779f37
+> Last edited: 2026-12-24 09:14 UTC (git)
+> Version: r401 / 43954c746
 KB METADATA -->
 
 # Thread Rift Guide
