@@ -10,8 +10,8 @@ tags: [soul,glorium,minion,cabin,civ,rush,crit,orange]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-23 21:13 UTC (git)
-> Version: r398 / 67d3b4a01
+> Last edited: 2026-12-23 21:14 UTC (git)
+> Version: r399 / 47926afff
 KB METADATA -->
 
 # Thread Tips And Tricks

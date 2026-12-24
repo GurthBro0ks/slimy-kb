@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "hostname": "slimy-nuc1",
-  "run_id": "20261223T111030Z-7c5dde2d",
+  "run_id": "20261223T231037Z-7c5dde2d",
   "prev_digest_date": null,
   "total_submissions": 0,
   "specimen_refs": [],
@@ -17,5 +17,5 @@
   "provider_summary": {},
   "error_summary": [],
   "scans_processed": [],
-  "generated_at": "2026-12-23T11:10:30.798966+00:00"
+  "generated_at": "2026-12-23T23:10:37.723517+00:00"
 }
