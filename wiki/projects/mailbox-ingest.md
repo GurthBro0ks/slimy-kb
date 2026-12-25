@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-24 21:13 UTC (git)
-> Version: r570 / f0d9f9985
+> Last edited: 2026-12-24 21:14 UTC (git)
+> Version: r571 / c4ca1c0f1
 KB METADATA -->
 
 Mailbox-based NUC-to-NUC communication ingest. Synchronizes reports from NUC1 to NUC2 via a shared git bare repository.

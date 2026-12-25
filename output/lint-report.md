@@ -1,6 +1,6 @@
 # KB Lint Report
 
-- **Generated:** 2026-12-24T21:13:13Z
+- **Generated:** 2026-12-25T09:13:14Z
 - **Host:** slimy-nuc2
 - **KB Root:** `/home/slimy/kb`
 - **Vault:** `/home/slimy/obsidian/slimyai-vault`
