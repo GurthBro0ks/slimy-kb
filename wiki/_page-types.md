@@ -4,8 +4,8 @@
 > Legacy pages using `> Category:` frontmatter remain valid. New and updated pages should use YAML frontmatter with `page_type`.
 
 <!-- KB METADATA
-> Last edited: 2026-12-25 09:13 UTC (git)
-> Version: r572 / 50cac4a13
+> Last edited: 2026-12-25 09:14 UTC (git)
+> Version: r573 / a600a86d8
 KB METADATA -->
 
 ## The 9 Page Types

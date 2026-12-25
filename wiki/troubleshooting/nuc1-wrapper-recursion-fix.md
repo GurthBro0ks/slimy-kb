@@ -6,8 +6,8 @@
 > Note: Re-verified 2026-04-11 (compile 20260411-230740): all sourced raw files current, no new content. Status: reviewed.
 
 <!-- KB METADATA
-> Last edited: 2026-12-25 09:13 UTC (git)
-> Version: r583 / 50cac4a13
+> Last edited: 2026-12-25 09:14 UTC (git)
+> Version: r584 / a600a86d8
 KB METADATA -->
 
 Fix for NUC1 wrapper recursion guard interference that caused finish-hook behavior drift and child-compile protection failures.

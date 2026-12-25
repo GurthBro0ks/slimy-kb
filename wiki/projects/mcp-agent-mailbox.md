@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-25 09:13 UTC (git)
-> Version: r573 / 50cac4a13
+> Last edited: 2026-12-25 09:14 UTC (git)
+> Version: r574 / a600a86d8
 KB METADATA -->
 
 MCP agent mail git mailbox repository. Used by MCP agents for inter-agent communication via git. Local-only on NUC2 with no remote push URL.
