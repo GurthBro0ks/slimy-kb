@@ -6,7 +6,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-26 09:13 UTC (git)
-> Version: r588 / d8d0f0b0b
+> Version: r589 / df4d329ca
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->

@@ -1,11 +1,11 @@
 # Low-Connectivity Pages
 
 > Pages with only 1 inbound link (weak connectivity). These may need more cross-linking.
-> Generated: 2026-12-26T09:13:14Z by kb-lint.sh
+> Generated: 2026-12-26T21:13:15Z by kb-lint.sh
 
 <!-- KB METADATA
 > Last edited: 2026-12-26 09:13 UTC (git)
-> Version: r590 / d8d0f0b0b
+> Version: r591 / df4d329ca
 KB METADATA -->
 
 **Total weak links: 8**
