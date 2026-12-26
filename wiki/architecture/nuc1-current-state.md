@@ -1,20 +1,20 @@
 # NUC1 Current State
 
 > Category: architecture
-> Updated: 2026-12-25T21:13:56Z
+> Updated: 2026-12-26T09:13:50Z
 > Sources: raw/inbox-nuc1/
 > Status: active
 
 <!-- KB METADATA
-> Last edited: 2026-12-25 21:14 UTC (git)
-> Version: r589 / 6fc262749
+> Last edited: 2026-12-26 09:13 UTC (git)
+> Version: r590 / d8d0f0b0b
 KB METADATA -->
 
 <!-- BEGIN MACHINE MANAGED — Do not edit manually -->
 
 ## Host
 - **Hostname:** slimy-nuc1
-- **Last seen:** 20261225T111048Z
+- **Last seen:** 20261225T231049Z
 
 ## Repository Status
 - **Total repos tracked:** 30
