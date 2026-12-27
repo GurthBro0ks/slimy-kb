@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-26 21:13 UTC (git)
-> Version: r579 / 7a47397ae
+> Last edited: 2026-12-27 09:13 UTC (git)
+> Version: r580 / 0e9e676be
 KB METADATA -->
 
 Self-hosted invite-only chat platform at chat.slimyai.xyz. Based on Stoat (Revolt fork). Not integrated with slimy-web auth — separate user management.

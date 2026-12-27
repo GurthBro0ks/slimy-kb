@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-26 21:13 UTC (git)
-> Version: r441 / 7a47397ae
+> Last edited: 2026-12-27 09:13 UTC (git)
+> Version: r442 / 0e9e676be
 KB METADATA -->
 
 KB bridge extension that publishes gear scan digests from NUC1 to NUC2's KB inbox.
