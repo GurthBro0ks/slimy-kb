@@ -11,7 +11,7 @@ tags: [goldfish,push,arena,gear,organ,brain,minion,rift]
 
 <!-- KB METADATA
 > Last edited: 2026-12-26 21:13 UTC (git)
-> Version: r410 / 065919d2d
+> Version: r411 / 7a47397ae
 KB METADATA -->
 
 # Thread Gurth Needs A Gear Update

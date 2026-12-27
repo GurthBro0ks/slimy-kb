@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-26 21:13 UTC (git)
-> Version: r579 / 065919d2d
+> Version: r580 / 7a47397ae
 KB METADATA -->
 
 This article captures recurring failures and proven fixes from recent execution history.
