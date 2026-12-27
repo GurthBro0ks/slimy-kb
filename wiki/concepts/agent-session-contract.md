@@ -6,8 +6,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-27 09:13 UTC (git)
-> Version: r581 / 0e9e676be
+> Last edited: 2026-12-27 09:14 UTC (git)
+> Version: r582 / 3c28ae990
 KB METADATA -->
 
 This concept defines the non-negotiable working contract used across SlimyAI repos.
