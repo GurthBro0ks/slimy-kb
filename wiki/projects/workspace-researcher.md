@@ -5,8 +5,8 @@
 > Status: draft
 
 <!-- KB METADATA
-> Last edited: 2026-12-28 09:13 UTC (git)
-> Version: r586 / 3b52e6d4b
+> Last edited: 2026-12-28 21:13 UTC (git)
+> Version: r587 / 568d96b94
 KB METADATA -->
 
 OpenClaw workspace researcher — the research-focused subagent in the OpenCLAW agent hierarchy. Handles information gathering, analysis, session management, memory protocols, heartbeat scheduling, and group chat safety. Part of the .openclaw agent framework.
