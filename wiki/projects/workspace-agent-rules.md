@@ -8,7 +8,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-28 09:13 UTC (git)
-> Version: r586 / bf2293be9
+> Version: r587 / 3b52e6d4b
 KB METADATA -->
 
 OpenCLAW workspace agent operating rules, compiled from the canonical `AGENTS.md` found in the workspace root.
