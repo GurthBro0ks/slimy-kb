@@ -1,6 +1,6 @@
 # NUC1 Gear Scan Digest — 2026-12-27
 
-**Generated:** 20261227T111059Z | **Host:** slimy-nuc1 | **run_id:** `20261227T111059Z-cfb737f1`
+**Generated:** 20261227T231100Z | **Host:** slimy-nuc1 | **run_id:** `20261227T231100Z-cfb737f1`
 
 ## Summary
 - Total submissions today: 0
@@ -14,4 +14,4 @@
 - queued: 0
 
 _schema_version: 1.0_
-_generated_at: 2026-12-27T11:10:59.731869+00:00_
+_generated_at: 2026-12-27T23:11:00.859524+00:00_
