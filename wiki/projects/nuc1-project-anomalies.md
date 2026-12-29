@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-28 21:13 UTC (git)
-> Version: r586 / 568d96b94
+> Version: r587 / 70739198b
 KB METADATA -->
 
 Anomalies and discrepancies found during NUC1 project discovery (2026-04-05).

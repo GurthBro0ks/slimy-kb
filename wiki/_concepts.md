@@ -3,7 +3,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-28 21:13 UTC (git)
-> Version: r596 / 568d96b94
+> Version: r597 / 70739198b
 KB METADATA -->
 
 - Agent session contract

@@ -11,7 +11,7 @@ tags: [relic,clam,farm,biome,skin]
 
 <!-- KB METADATA
 > Last edited: 2026-12-28 21:13 UTC (git)
-> Version: r418 / 568d96b94
+> Version: r419 / 70739198b
 KB METADATA -->
 
 # Thread Kaleido Explanation And Tips
