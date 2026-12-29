@@ -10,8 +10,8 @@ tags: [farm,push,gear,soul,minion,rift,persia,f2p]
 ---
 
 <!-- KB METADATA
-> Last edited: 2026-12-28 21:13 UTC (git)
-> Version: r419 / 70739198b
+> Last edited: 2026-12-29 09:13 UTC (git)
+> Version: r420 / 8a01e3506
 KB METADATA -->
 
 # Thread Gear Leveling Guide
