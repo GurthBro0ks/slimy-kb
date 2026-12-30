@@ -6,8 +6,8 @@
 > Status: reviewed
 
 <!-- KB METADATA
-> Last edited: 2026-12-30 09:13 UTC (git)
-> Version: r599 / ac027b8a6
+> Last edited: 2026-12-30 21:13 UTC (git)
+> Version: r600 / dc85b3ca4
 KB METADATA -->
 
 This pattern standardizes how a SlimyAI agent session is opened and closed.
