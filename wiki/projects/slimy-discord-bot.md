@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-30 09:13 UTC (git)
-> Version: r593 / e059e77bd
+> Version: r594 / ac027b8a6
 KB METADATA -->
 
 The Slimy Discord Bot is a TypeScript Discord bot powered by the slimy-monorepo, serving AI chat, memory workflows, club analytics, and operations tooling across 3 Discord servers.

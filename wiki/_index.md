@@ -4,7 +4,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-30 09:13 UTC (git)
-> Version: r672 / e059e77bd
+> Version: r673 / ac027b8a6
 KB METADATA -->
 
 ---
