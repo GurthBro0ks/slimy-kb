@@ -8,7 +8,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-30 21:13 UTC (git)
-> Version: r597 / dc85b3ca4
+> Version: r598 / 8665e122d
 KB METADATA -->
 
 Normalized GitHub remotes to SSH on NUC2 so `slimy-agent-finish.sh` can push repos without triggering interactive credential prompts. All GurthBro0ks-owned and `wshobson`-owned repos use SSH; third-party and local-only repos are excluded with appropriate guards.

@@ -7,7 +7,7 @@
 
 <!-- KB METADATA
 > Last edited: 2026-12-30 21:13 UTC (git)
-> Version: r605 / dc85b3ca4
+> Version: r606 / 8665e122d
 KB METADATA -->
 
 Fix for NUC1 wrapper recursion guard interference that caused finish-hook behavior drift and child-compile protection failures.
