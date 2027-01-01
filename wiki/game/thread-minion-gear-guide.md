@@ -11,7 +11,7 @@ tags: [relic,gear,organ,minion,army,rocket,cabin,skin]
 
 <!-- KB METADATA
 > Last edited: 2027-01-01 09:13 UTC (git)
-> Version: r432 / d4bdd6313
+> Version: r433 / d38c1d28c
 KB METADATA -->
 
 # Thread Minion Gear Guide
