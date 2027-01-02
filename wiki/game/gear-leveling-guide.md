@@ -16,8 +16,8 @@ Prioritization order for leveling gear and gear souls, based on Taeyeon's guide 
 > **Note:** SMS has more value outside rift because damage % on snail is low without rift museum damage% boosts. SMS can be pushed earlier for other fights.
 
 <!-- KB METADATA
-> Last edited: 2027-01-01 21:13 UTC (git)
-> Version: r456 / dc44f8641
+> Last edited: 2027-01-01 21:14 UTC (git)
+> Version: r457 / b22fe59fc
 KB METADATA -->
 
 ## Baseline Rift Priority (Pre-Rift 2/3 and Persia)
